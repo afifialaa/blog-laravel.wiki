@@ -286,3 +286,92 @@
                 "title": "title of article 2"
             }
     }}'`
+
+# Comment
+
+## Routes
+
+| Method        | URL                  | description            |
+| ------------- | -------------        |-------------           |
+| POST          | /article/{article_id}/comment  |create a new comment  |
+| DELETE           | /article/{article_id}/comment/{id}  |delete a comment|
+| GET           | /article/{article_id}/comments}  |read all comments|
+
+## **Comment Create**
+* **URL**
+
+    /article/{article_id}/comment
+
+* **Method**
+
+    POST
+
+* **Headers**
+
+    `Content-Type: application/json`
+
+* **Request Params**
+
+    1. article_id: number
+    2. comment: string
+    3. user_id: string
+
+* **example** :
+
+    `{'article_id': '1', 'comment':'the new comment', 'user_id':'19'}`
+    
+*  **Success Response**
+    * **code** 201
+    * **content** `{"msg": "Comment was created"}'`
+
+## **Comment Delete**
+* **URL**
+
+    /article/{article_id}/comment/{id}
+
+* **Method**
+
+    DELETE
+
+* **Headers**
+
+    `Content-Type: application/json`
+
+* **Request Params**
+
+    1. article_id: string
+    2. id: string
+    3. user_id: string
+
+* **example** :
+
+    `{'article_id': '1', 'id':'2', 'user_id':'19'}`
+    
+*  **Success Response**
+    * **code** 201
+    * **content** `{"msg": "Comment was deleted"}'`
+
+## **Comment Index**
+* **URL**
+
+    /article/{article_id}/comments
+
+* **Method**
+
+    GET
+
+* **Headers**
+
+    `Content-Type: application/json`
+
+* **Request Params**
+
+    1. article_id: string
+
+* **example** :
+
+    `{'article_id': '1'}`
+    
+*  **Success Response**
+    * **code** 201
+    * **content** `{"comments": "Comment was deleted"}'`
