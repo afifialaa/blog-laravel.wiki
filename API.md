@@ -8,6 +8,10 @@
 | POST           | /user/login  |authenticate  a user|
 
 ## **User Register**
+* **Description**
+
+    Registers a new user
+
 * **URL**
 
     /user/register
